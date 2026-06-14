@@ -21,8 +21,8 @@
   "homepage": "https://github.com/MISP/misp-modules/#readme",
   "devDependencies": {
     "terser": "^5.39.0",
-    "vite": "^6.3.3",
-    "vite-plugin-static-copy": "^2.3.1"
+    "vite": "^8.0.16",
+    "vite-plugin-static-copy": "^4.1.1"
   },
   "dependencies": {
     "@codemirror/lang-markdown": "^6.0.1",
